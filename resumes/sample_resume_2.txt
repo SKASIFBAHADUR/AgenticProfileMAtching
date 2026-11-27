@@ -1,0 +1,52 @@
+NEEL CHAVAN
+QA Automation Engineer | SDET | Java | Playwright
+Pune, India | neel@example.com | +91-XXXXXXXXXX | LinkedIn | GitHub
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3+ years of experience in manual and automation testing. Skilled in building scalable test automation frameworks using Playwright, Cypress, JavaScript/TypeScript, and JUnit. Experienced in API testing, regression testing, CI/CD, and working closely with development teams. Also have hands-on experience with Java, Spring Boot, React, Kafka, and databases.
+
+TECHNICAL SKILLS
+Automation: Playwright, Cypress, JUnit
+Languages: Java, JavaScript, TypeScript, SQL
+Backend: Spring Boot, REST APIs, Kafka
+Frontend: React, TypeScript
+Databases: PostgreSQL, MongoDB
+CI/CD: GitHub Actions, GitLab CI/CD, Docker
+Testing: UI Testing, API Testing, Regression, Integration Testing
+Tools: Git, Postman, Gradle
+
+PROFESSIONAL EXPERIENCE
+
+QA Automation Engineer | ABC Technologies | Pune, India
+2023 – Present
+- Developed and maintained automated UI test suites using Playwright and Cypress.
+- Automated more than 1,200 test cases for critical application workflows.
+- Created reusable test utilities, fixtures, and page-object components.
+- Performed functional, regression, integration, and API testing.
+- Investigated failures and worked with developers to identify root causes.
+- Integrated automated tests into CI/CD pipelines.
+- Participated in requirement analysis, test planning, defect reporting, and release validation.
+- Worked in Agile teams with developers, product managers, and QA engineers.
+
+ADDITIONAL DEVELOPMENT EXPERIENCE
+- Developed Java and Spring Boot applications as part of personal and team projects.
+- Built REST APIs and worked with PostgreSQL and MongoDB.
+- Implemented Kafka-based event processing.
+- Used Docker for application deployment and CI/CD workflows.
+- Applied OOP, SOLID principles, and common design patterns.
+
+PROJECTS
+
+Entain CRM Automation
+- Built and maintained a Playwright automation suite containing 1,200+ test cases.
+- Improved regression coverage through reusable automation components.
+- Integrated automated execution with CI/CD workflows.
+
+Seat Booking System
+- Developed a Java/Spring Boot booking application with PostgreSQL.
+- Implemented seat booking, pricing, payment-related functionality, and optional booking extras.
+- Used Factory, Decorator, and Observer design patterns.
+
+EDUCATION
+Bachelor of Engineering in Computer Science
+University Name | 2019 – 2023

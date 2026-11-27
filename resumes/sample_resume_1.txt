@@ -1,0 +1,52 @@
+ARJUN MEHTA
+Backend Software Engineer | Java | Spring Boot | Microservices
+Bengaluru, India | arjun.mehta@example.com | +91-XXXXXXXXXX | LinkedIn | GitHub
+
+PROFESSIONAL SUMMARY
+Backend Software Engineer with 4+ years of experience building scalable REST APIs and backend services using Java and Spring Boot. Experienced in microservices, PostgreSQL, Redis, Kafka, Docker, and CI/CD. Strong understanding of object-oriented design, system design fundamentals, database optimization, and Agile development.
+
+TECHNICAL SKILLS
+Languages: Java, SQL
+Backend: Spring Boot, Spring MVC, Spring Data JPA, REST APIs, Microservices
+Messaging: Apache Kafka
+Databases: PostgreSQL, MySQL, Redis
+Cloud & DevOps: AWS, Docker, GitHub Actions
+Testing: JUnit, Mockito, Postman
+Tools: Git, Gradle, IntelliJ IDEA
+
+PROFESSIONAL EXPERIENCE
+
+Software Engineer | FinTech Solutions Pvt. Ltd. | Bengaluru, India
+2022 – Present
+- Developed and maintained Java/Spring Boot microservices supporting payment and transaction workflows.
+- Designed REST APIs for customer onboarding, account management, and transaction processing.
+- Improved database performance by optimizing SQL queries and JPA repository operations.
+- Implemented Kafka-based asynchronous processing for transaction events.
+- Added unit and integration tests using JUnit and Mockito.
+- Containerized services using Docker and integrated automated builds and tests into CI/CD pipelines.
+- Investigated production issues using application logs and monitoring tools and collaborated with cross-functional teams.
+- Participated in code reviews, sprint planning, technical discussions, and release activities.
+
+Junior Software Engineer | TechNova Systems | Pune, India
+2021 – 2022
+- Built backend modules using Java, Spring Boot, and PostgreSQL.
+- Developed CRUD APIs and implemented request validation and exception handling.
+- Worked with developers and QA engineers to troubleshoot application defects.
+- Created reusable service and repository components following clean-code practices.
+
+PROJECTS
+
+Payment Processing Platform
+- Built Spring Boot microservices for payment initiation, transaction status, and notification workflows.
+- Used Kafka for event-driven communication between services.
+- Implemented PostgreSQL persistence using Spring Data JPA.
+- Added Docker-based local development and CI/CD automation.
+
+Inventory Management API
+- Developed REST APIs for products, inventory, and order management.
+- Implemented role-based access and validation.
+- Added unit tests with JUnit and Mockito.
+
+EDUCATION
+Bachelor of Engineering in Information Technology
+University Name | 2017 – 2021

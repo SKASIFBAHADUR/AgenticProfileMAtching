@@ -1,0 +1,54 @@
+PRIYA SHARMA
+Senior QA Engineer | SDET | Python | Selenium | API Automation
+Hyderabad, India | priya.sharma@example.com | +91-XXXXXXXXXX | LinkedIn | GitHub
+
+PROFESSIONAL SUMMARY
+Senior QA Engineer with 5+ years of experience in manual and automation testing for web and API-based applications. Skilled in Python, Selenium, Playwright, REST API automation, pytest, SQL, and CI/CD. Experienced in designing automation frameworks, improving regression coverage, analyzing failures, and collaborating with engineering and product teams in Agile environments.
+
+TECHNICAL SKILLS
+Automation: Selenium, Playwright, pytest
+Languages: Python, JavaScript, SQL
+API Testing: REST APIs, Postman, Requests
+Databases: PostgreSQL, MySQL
+CI/CD: Jenkins, GitHub Actions, Docker
+Testing: Functional, Regression, Integration, API, End-to-End
+Tools: Git, Jira, Linux
+
+PROFESSIONAL EXPERIENCE
+
+Senior QA Engineer | CloudWorks Technologies | Hyderabad, India
+2021 – Present
+- Designed and maintained a Python-based automation framework using Selenium and pytest.
+- Automated more than 900 functional and regression test scenarios across critical application workflows.
+- Developed API automation suites using Python Requests and Postman.
+- Created reusable page objects, fixtures, utilities, and test-data management components.
+- Integrated automated regression suites with Jenkins and GitHub Actions pipelines.
+- Performed root-cause analysis for failed automation and production defects.
+- Worked closely with developers to reproduce issues and validate fixes.
+- Participated in requirement reviews, test planning, release validation, and Agile ceremonies.
+- Mentored junior QA engineers on automation practices and framework usage.
+
+QA Engineer | DigitalSphere Ltd. | Chennai, India
+2019 – 2021
+- Executed functional, regression, smoke, and integration testing for web applications.
+- Converted high-priority manual test cases into automated Selenium tests.
+- Performed API validation using Postman and SQL-based backend verification.
+- Reported and tracked defects using Jira and collaborated with developers through resolution.
+- Prepared test reports and supported release sign-off activities.
+
+PROJECTS
+
+E-Commerce Test Automation Framework
+- Built a reusable Selenium + Python + pytest framework for an e-commerce platform.
+- Automated login, product search, cart, checkout, and order-management workflows.
+- Added parallel test execution to reduce regression execution time.
+- Integrated the framework with Jenkins for scheduled and pull-request execution.
+
+Customer API Automation
+- Created automated API tests for customer registration, authentication, and profile management.
+- Validated HTTP status codes, response payloads, headers, and database state.
+- Added reusable API clients and test-data utilities.
+
+EDUCATION
+Bachelor of Technology in Computer Science
+University Name | 2015 – 2019
